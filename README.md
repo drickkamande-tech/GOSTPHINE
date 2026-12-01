@@ -28,7 +28,7 @@ GhostPine is a Python-based defensive security monitoring tool designed to inspe
 
 Clone the repository:
 
-    git clone https://github.com/YOUR-USERNAME/GhostPine.git
+    git clone https://github.com/drickkamande-tech/GhostPine.git
 
 Enter the directory:
 
